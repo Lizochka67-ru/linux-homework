@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Виртуальные окружения
+venv/
+ENV/
+.venv/
+.conda/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
